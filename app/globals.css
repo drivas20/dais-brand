@@ -3,25 +3,82 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background: #0D0D0D;
+  --foreground: #F5F5F3;
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #0D0D0D;
+  color: #F5F5F3;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 @layer utilities {
-  .text-balance {
-    text-wrap: balance;
+  .section-label {
+    font-family: var(--font-inter), sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: #1ABCAA;
+    opacity: 0.7;
+    font-weight: 400;
+  }
+
+  .sub-label {
+    font-family: var(--font-inter), sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(245, 245, 243, 0.3);
+    font-weight: 400;
+  }
+
+  .font-barlow {
+    font-family: var(--font-barlow), sans-serif;
+  }
+
+  .font-instrument {
+    font-family: var(--font-instrument), serif;
+  }
+
+  .font-inter {
+    font-family: var(--font-inter), sans-serif;
+  }
+
+  /* Gradient utilities */
+  .gradient-teal-rise {
+    background: linear-gradient(160deg, #0D6B6B, #1ABCAA);
+  }
+  .gradient-cyan-mist {
+    background: linear-gradient(160deg, #00C8D4, #A8EDE5);
+  }
+  .gradient-coral-rhapsody {
+    background: linear-gradient(160deg, #E8442A, #7B5B8C);
+  }
+  .gradient-teal-slate {
+    background: linear-gradient(160deg, #1ABCAA, #5B6B9C);
+  }
+  .gradient-sunset {
+    background: linear-gradient(160deg, #E8442A, #E8A853);
+  }
+
+  /* Teal cinematic tile */
+  .tile-teal-cinematic {
+    background: linear-gradient(135deg, #031A17 0%, #083D37 40%, #1ABCAA 100%);
+  }
+  /* Black & gold tile */
+  .tile-black-gold {
+    background: linear-gradient(160deg, #0D0D0D 0%, #1C1408 60%, #D4A853 100%);
+  }
+  /* Holographic tile */
+  .tile-holographic {
+    background: linear-gradient(135deg, #1ABCAA 0%, #6B5B8C 50%, #D4A853 100%);
+  }
+  /* Filmic editorial tile */
+  .tile-filmic {
+    background: linear-gradient(135deg, #0D1825 0%, #2E2340 50%, #4A3D66 100%);
   }
 }
